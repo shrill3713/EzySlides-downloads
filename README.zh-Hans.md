@@ -1,3 +1,5 @@
+<img src="https://shrill3713.github.io/EzySlides-downloads/assets/app-icon.png" alt="EzySlides" width="128" height="128">
+
 # EzySlides
 
 [English](README.md) · [简体中文](README.zh-Hans.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md)
