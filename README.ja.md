@@ -1,71 +1,45 @@
-# EzySlidesのダウンロード
+# EzySlides
 
 [English](README.md) · [简体中文](README.zh-Hans.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md)
 
+EzySlidesはMac・Windows向けのオフラインスライドショー操作アプリです。手元の作業画面でローカルの画像や動画を準備・操作し、独立した観客用ウインドウにはプレゼンテーションだけを表示できます。ダウンロードは無料で、アカウントや支払いは不要です。
 
-EzySlidesは.ezyslides形式のプレイリストに対応しています。ポータブル版は書き込み可能なフォルダに展開してください。
+[ウェブサイト](https://shrill3713.github.io/EzySlides-downloads/ja/) · [ダウンロードとリリース](https://github.com/shrill3713/EzySlides-downloads/releases/latest) · [チュートリアル](https://shrill3713.github.io/EzySlides-downloads/ja/support/)
 
-EzySlidesは、操作用と観客用の独立したウインドウを備えたMac・Windows向けのオフラインスライドショー操作アプリです。ダウンロードは無料で、アカウントや支払いは不要です。このリポジトリには配布物と公開ドキュメントのみを置いています。アプリのソースコードは非公開です。
+## 主な機能
 
-## ダウンロード · 0.3.1
+- **操作画面と観客画面を分離。** 外部ディスプレイに観客用ウインドウを表示したり、会議アプリでそのウインドウを共有したりできます。
+- **繰り返し使えるプレイリスト。** ローカルのファイルやフォルダを取り込み、スライドを並べ替え、メディアのコピーをアプリのローカルライブラリに保存します。
+- **上映中も手元で準備。** 現在のスライドを表示したまま、別のスライドを閲覧・プレビュー・編集できます。選択は準備、再生操作で観客画面に送ります。
+- **作業に合った画面を選択。** フルエディタで準備し、コンパクトコントローラへ切り替え、必要に応じてローカルモニタで観客画面を確認できます。
+- **進行をコントロール。** 選択したスライドの再生、動画の一時停止・再開、停止、次のスライドへの移動ができます。全スライド再生はリスト順、シャッフルは対応する各スライドをランダムな順で一度ずつ再生します。
+- **すっきりした出力画面。** 観客用ディスプレイを選び、フルスクリーンや枠なしウインドウを使えます。項目の間には黒い待機画面や中央のメッセージを表示できます。
+- **プレイリストの共有とバックアップ。** 設定とメディアを含む `.ezyslides` ファイルを書き出し、別のコンピュータに読み込めます。再生できるメディア形式はプラットフォームによって異なります。
+- **オフラインで利用。** アップロードやクラウドライブラリなしでローカルメディアを上映できます。UIは英語、簡体字中国語、日本語、韓国語、ロシア語に対応しています。
 
-| プラットフォーム | パッケージ | ダウンロード |
-| --- | --- | --- |
-| Mac Apple Silicon · macOS 13+ | DMG — 推奨 | [EzySlides-0.3.1-macOS-ARM64.dmg](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/EzySlides-0.3.1-macOS-ARM64.dmg) |
-| Mac Apple Silicon · macOS 13+ | ZIP — 代替 | [EzySlides-0.3.1-macOS-ARM64.zip](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/EzySlides-0.3.1-macOS-ARM64.zip) |
-| Windows x64 · Intel/AMD | 標準版 — 推奨 | [EzySlides-0.3.1-Windows-x64.zip](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/EzySlides-0.3.1-Windows-x64.zip) |
-| Windows ARM64 · Windows on Arm | 標準版 — 推奨 | [EzySlides-0.3.1-Windows-ARM64.zip](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/EzySlides-0.3.1-Windows-ARM64.zip) |
-| Windows x64 · Intel/AMD | ポータブル版 | [EzySlides-0.3.1-Windows-x64-PortableData.zip](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/EzySlides-0.3.1-Windows-x64-PortableData.zip) |
-| Windows ARM64 · Windows on Arm | ポータブル版 | [EzySlides-0.3.1-Windows-ARM64-PortableData.zip](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/EzySlides-0.3.1-Windows-ARM64-PortableData.zip) |
-| Mac | SHA-256チェックサム | [SHA256SUMS-macOS.txt](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/SHA256SUMS-macOS.txt) |
-| Windows | SHA-256チェックサム | [SHA256SUMS-Windows.txt](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/SHA256SUMS-Windows.txt) |
+## 活用シーン
 
-## 動作環境
+- **会議やプレゼンテーション：** ファイル名と操作ボタンを手元に残し、画像や動画クリップを必要なタイミングで再生。
+- **オンライン・ハイブリッド会議：** 会議ソフトで観客用ウインドウを共有しながら、次の項目を手元で準備。
+- **イベントやリハーサル：** メディアを事前に並べ、任意のスライドへ移動したり、全スライド再生やシャッフルでリストを一巡したりできます。
 
-Mac：Apple Silicon搭載、macOS 13以降。これらのパッケージはIntel Macに対応していません。Windows：Windows 11 25H2（ビルド26200）以降、x64またはARM64。Windowsパッケージには.NETとWindows App SDKのランタイムを同梱しています。
+## ダウンロード
 
-## Macへのインストール
+アプリのパッケージ、対応OSとアーキテクチャ、インストール手順、リリースノート、チェックサム、署名情報は **[リリースページ](https://github.com/shrill3713/EzySlides-downloads/releases/latest)** をご覧ください。以前のバージョンは[すべてのリリース](https://github.com/shrill3713/EzySlides-downloads/releases)から確認できます。
 
-1. DMGをダウンロードして開き、左側の **EzySlides** を右側の **Applications（アプリケーション）** にドラッグします。表示される項目はこの2つだけです。ディスクイメージを取り出してから、アプリケーションフォルダのEzySlidesを開きます。
-2. 代替のZIPを使う場合は、展開してEzySlides.appをアプリケーションフォルダに移動します。
-3. アプリとDMGはDeveloper IDで署名されていますが、**Appleによる公証は受けていません**。macOSにブロックされた場合は、その項目を一度開こうとして警告を閉じ、**システム設定 → プライバシーとセキュリティ → セキュリティ → このまま開く**を選び、認証して開きます。インストール後のアプリも個別にブロックされた場合は繰り返します。管理対象のMacでは許可されない場合があります。このリポジトリから入手した信頼できるファイルに限って行い、マルウェアや破損の警告は回避しないでください。
+## はじめに
 
-## Windowsへのインストール
+1. お使いのコンピュータに合ったパッケージをダウンロードし、そのリリースの手順に従ってインストールします。
+2. プレイリストを作成し、ローカルメディアを取り込んでスライドを並べます。
+3. プレゼンテーション用ディスプレイに観客用ウインドウを表示するか、会議アプリで共有対象に選びます。
+4. スライドを選んで再生します。必要に応じてコンパクトコントローラやローカルモニタを使います。
 
-1. Intel/AMD搭載PCでは **x64**、Windows on Armでは **ARM64** を選びます。通常は標準版を推奨します。
-2. **ZIP全体**を書き込み可能なフォルダに展開し、**EzySlides.exe** を実行します。**App** フォルダは同じ場所に置いてください。インストーラや管理者権限は不要です。
-3. アプリの実行ファイルは**未署名**です。Windowsや組織のポリシーにより警告・ブロックされることがあります。システムのセキュリティ保護は無効にしないでください。
-
-**標準版**はプレイリスト、取り込んだメディア、設定を `%LOCALAPPDATA%\EzySlides` に保存します。**ポータブル版**はEzySlides.exeの隣の `EzySlidesData` に保存します。`EzySlides.exe`、`App`、`EzySlidesData`、`ezyslides-portable.flag` を一緒に保ち、フォルダを書き込み可能にしてください。
-
-## 手動更新とバックアップ
-
-更新前にEzySlidesを終了し、**プレイリストを共有**で大切なプレイリストをバックアップしてください。
-
-- **Mac：**アプリケーションフォルダのアプリを置き換えます。既存のアプリコンテナ内のライブラリは保持されます。
-- **Windows標準版：**新しいフォルダに展開して起動します。ユーザーごとのライブラリは保持されます。
-- **Windowsポータブル版：****起動する前に**、既存の `EzySlidesData` を新しく展開したポータブル版フォルダへコピーします。移動時はフォルダ全体をコピーしてください。そのフォルダを削除するとライブラリも削除されます。
-
-更新は手動です。自動更新機能はありません。開発用とインストール済みパッケージのデータは別管理です。移行にはプレイリストの書き出し・読み込みを使ってください。
-
-## ダウンロードの検証
-
-対応するプラットフォームのチェックサムファイルをダウンロードします。ターミナルまたはPowerShellでパッケージのハッシュ値を計算し、ファイル内の値と完全に一致することを確認してください。
-
-Mac:
-
-```sh
-shasum -a 256 "EzySlides-0.3.1-macOS-ARM64.dmg"
-```
-
-Windows PowerShell:
-
-```powershell
-Get-FileHash .\EzySlides-0.3.1-Windows-x64.zip -Algorithm SHA256
-```
+[ウェブサイトのチュートリアル](https://shrill3713.github.io/EzySlides-downloads/ja/support/)では、ディスプレイ設定、コンパクト操作、プレイリスト、取り込み、並べ替えを説明しています。実演はMacの画面です。Windowsでも基本の進行は同じですが、ウインドウやメニューの見た目が異なります。更新やコンピュータの移行前には、プレイリストの共有機能で大切な内容をバックアップしてください。
 
 ## サポートとライセンス情報
 
-チュートリアルとインストールガイドはウェブサイトをご覧ください。お問い合わせは **ezyslides.19dy2@aleeas.com** へ、OS、アプリのバージョン、再現手順を添えてお送りください。必要性と同意を確認するまでは、非公開のメディアやプレイリストを送らないでください。GitHub Issuesは無効です。
+お問い合わせは **ezyslides.19dy2@aleeas.com** へ、OS、アプリのバージョン、問題の再現手順を添えてお送りください。非公開のメディアやプレイリストは、必要性と同意を確認した場合にのみ送ってください。
 
-[ウェブサイトのチュートリアル](https://ezyslides.epgem.workers.dev/ja/support/) · [リリースノート](RELEASE-NOTES-0.3.1.ja.md) · [Appleのアプリ起動ガイド](https://support.apple.com/en-us/102445) · [サードパーティのライセンス情報](THIRD_PARTY_NOTICES.txt)
+このリポジトリには配布物と公開ドキュメントを置いています。アプリのソースコードは非公開です。
+
+[プライバシーポリシー](https://shrill3713.github.io/EzySlides-downloads/ja/privacy/) · [サードパーティのライセンス情報](THIRD_PARTY_NOTICES.txt)
