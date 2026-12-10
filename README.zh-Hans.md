@@ -1,379 +1,219 @@
 <details lang="en" name="readme-languages">
 <summary>English</summary>
 
-<img src="assets/mac-0.4.0/app-icon.png" alt="EzySlides" width="128" height="128">
+<img src="assets/mac-0.4.0/app-icon.png" alt="EzySlides" width="96" height="96">
 
-# EzySlides for Mac
+# EzySlides
 
-Version 0.4.0
-
-**Installer revision — 10 December 2026:** Build 4 removes unnecessary build and filesystem metadata. App version remains 0.4.0.
-
-The latest Mac version is based on EzySlides Nano, now the main version of EzySlides.
-
-## What's new
-
-- Simpler UI
-- Better video editing
-
-## Download for Mac
-
-[DMG](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.4.0/EzySlides-0.4.0-macOS-ARM64.dmg) · [ZIP](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.4.0/EzySlides-0.4.0-macOS-ARM64.zip) · [SHA-256](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.4.0/SHA256SUMS-macOS.txt)
-
-Developer ID signed; not notarized by Apple. Open the DMG and drag EzySlides to Applications. For the ZIP, extract it and move the app to Applications. If macOS blocks the app, follow Apple’s [opening instructions](https://support.apple.com/en-us/102445). The new Mac interface is not fully localized.
-
-Apple Silicon, macOS 13 or later. Intel Macs are not supported.
+A simple, compact slideshow controller for Mac and Windows. Keep your controls hidden and your audience output clear.
 
 ## Get started
 
 EzySlides uses your existing files directly. It does not duplicate or store slides or media inside the app.
 
-1. Organize your slides and videos in a folder.
+1. Organize your images and videos in a folder.
 2. Add them to EzySlides.
-3. Arrange slides, edit videos, and play your slideshow.
+3. Arrange slides, trim videos, and play your slideshow.
 
 Your session lasts until you close the app. Slide order and edits are not saved. Your original files stay unchanged.
 
-### Add slides
+## Add and edit
 
-Click **Add**, choose files or a folder, then click **Add**. You can also drop a folder into the controller.
+- **Add slides:** Add files or a folder, or drag them into the controller. Folder contents load in filename order. Use prefixes such as `01`, `02`, `03` for your preferred order, then rearrange slides as needed.
+- **Trim videos:** Select a video, right-click → **Edit**, adjust the trim handles or Start/End times, then **Apply**. The source video is never altered.
 
-![Default compact controller with Add access point](assets/mac-0.4.0/add-slides.jpg)
+## Present your way
 
-### Edit a video
+- **Output:** Place the audience window on any connected display, windowed or fullscreen.
+- **Standby:** Show a custom message or a black screen between slides.
+- **Frameless:** Hide the audience window's title bar and frame. Resize from its edges or corners; press and drag inside to move it.
+- **Local Monitor:** See the live audience output on your own screen when the main display is difficult to see or viewed at an angle.
+- **Playback:** Play individual slides, use **Play All** in slide order, or **Shuffle** for random order.
 
-Select a video, then click **Edit**. Drag the trim handles or enter Start and End times, then click **Apply**.
+Output and monitor options are available from the controller's gear button.
 
-![Default compact controller with Demo Video selected and Edit access point](assets/mac-0.4.0/select-video.jpg)
+## Downloads and help
 
-Shown at its default compact size, separate from the audience output window. Screenshots use demo media and English button labels.
+[Latest release](https://github.com/shrill3713/EzySlides-downloads/releases/latest) · [All releases](https://github.com/shrill3713/EzySlides-downloads/releases)
 
-## Presentation features
+See each release for supported systems, installation instructions, and build details. This overview describes the current session-based app; older Mac and Windows releases may behave differently.
 
-**Frameless mode:** Show the slideshow without a window frame. Open the controller’s gear button and turn on **Frameless Output**. This affects the audience output window.
-
-**Local monitor:** Preview the audience slideshow on your local screen. Open the controller’s gear button and click **Show Local Monitor**.
-
-The gear access point appears at the top right of the controller screenshot above. Both controls are also in the Output menu.
-
-## Updating from the older Mac app
-
-This version does not open saved libraries or .ezyslides playlists. Keep a separate copy of the older app if you still need its saved playlists. Add your original media files to start a new session.
-
-## Windows
-
-Existing downloads remain available. Updates will follow.
-
-- [Windows x64 — Standard](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/EzySlides-0.3.1-Windows-x64.zip)
-- [Windows x64 — Portable](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/EzySlides-0.3.1-Windows-x64-PortableData.zip)
-- [Windows ARM64 — Standard](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/EzySlides-0.3.1-Windows-ARM64.zip)
-- [Windows ARM64 — Portable](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/EzySlides-0.3.1-Windows-ARM64-PortableData.zip)
-- [Windows — SHA-256 checksums](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/SHA256SUMS-Windows.txt)
-
-Windows requires Windows 11 25H2 (build 26200) or later. Extract the whole ZIP and run EzySlides.exe. Standard keeps the library in your user profile; Portable keeps EzySlidesData beside the app in a writable folder.
+Support: **ezyslides.19dy2@aleeas.com** · [Third-party notices](THIRD_PARTY_NOTICES.txt)
 
 </details>
 
 <details lang="zh-Hans" name="readme-languages" open>
 <summary>简体中文</summary>
 
-<img src="assets/mac-0.4.0/app-icon.png" alt="EzySlides" width="128" height="128">
+<img src="assets/mac-0.4.0/app-icon.png" alt="EzySlides" width="96" height="96">
 
-# 适用于 Mac 的 EzySlides
+# EzySlides
 
-版本 0.4.0
-
-**安装包修订 — 2026年12月10日：** 构建 4 移除了不必要的构建及文件系统元数据。应用版本仍为 0.4.0。
-
-最新的 Mac 版本以 EzySlides Nano 为基础，现已成为 EzySlides 的主版本。
-
-## 新增功能
-
-- 更简洁的界面
-- 更好的视频编辑
-
-## 下载 Mac 版
-
-[DMG](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.4.0/EzySlides-0.4.0-macOS-ARM64.dmg) · [ZIP](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.4.0/EzySlides-0.4.0-macOS-ARM64.zip) · [SHA-256](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.4.0/SHA256SUMS-macOS.txt)
-
-已使用 Developer ID 签名，但未经 Apple 公证。打开 DMG，将 EzySlides 拖入 Applications。使用 ZIP 时，解压后将应用移至 Applications。如果 macOS 阻止打开，请参阅 Apple 的[打开应用指南](https://support.apple.com/zh-cn/102445)。新的 Mac 界面尚未完全本地化。
-
-适用于搭载 Apple 芯片、运行 macOS 13 或更高版本的 Mac。不支持 Intel Mac。
+适用于 Mac 和 Windows 的简洁、小巧的幻灯片播放控制器。隐藏操作界面，让观众只看到清晰的演示内容。
 
 ## 开始使用
 
 EzySlides 直接使用您现有的文件，不会在应用内复制或存储幻灯片或媒体。
 
-1. 将幻灯片和视频整理到一个文件夹中。
+1. 将图片和视频整理到一个文件夹中。
 2. 将它们添加到 EzySlides。
-3. 排列幻灯片、编辑视频，然后播放幻灯片。
+3. 排列幻灯片、裁剪视频，然后播放幻灯片。
 
 当前会话仅保留到您关闭应用为止。幻灯片顺序和编辑不会保存，原始文件保持不变。
 
-### 添加幻灯片
+## 添加与编辑
 
-点击 **Add**，选择文件或文件夹，再点击 **Add**。您也可以将文件夹拖入控制器。
+- **添加幻灯片：** 添加文件或文件夹，也可将其拖入控制器。文件夹中的文件按文件名顺序加载。建议使用 `01`、`02`、`03` 等前缀指定顺序，添加后也可重新排列。
+- **裁剪视频：** 选中视频，右键点击 → **Edit**，调整裁剪手柄或 Start/End 时间，然后点击 **Apply**。原始视频不会被修改。
 
-![默认紧凑控制器中的 Add 按钮](assets/mac-0.4.0/add-slides.jpg)
+## 自由演示
 
-### 编辑视频
+- **输出：** 将观众窗口放在任意连接的显示器上，以窗口或全屏方式显示。
+- **待机：** 在幻灯片之间显示自定义消息或黑屏。
+- **无边框：** 隐藏观众窗口的标题栏和边框。从边缘或角落调整大小；在窗口内部按住并拖动即可移动。
+- **本地监视器：** 当主显示器不易看清或观看角度不佳时，在自己的屏幕上查看观众正在看到的内容。
+- **播放：** 单独播放幻灯片，使用 **Play All** 按顺序播放，或使用 **Shuffle** 随机播放。
 
-选中视频，然后点击 **Edit**。拖动裁剪手柄，或输入 Start 和 End 时间，再点击 **Apply**。
+输出和监视器选项位于控制器的齿轮按钮中。
 
-![默认紧凑控制器中选中的 Demo Video 及 Edit 按钮](assets/mac-0.4.0/select-video.jpg)
+## 下载与帮助
 
-控制器以默认紧凑大小显示，与观众输出窗口分开。截图使用演示素材和英文按钮名称。
+[最新版本](https://github.com/shrill3713/EzySlides-downloads/releases/latest) · [所有版本](https://github.com/shrill3713/EzySlides-downloads/releases)
 
-## 演示功能
+支持的系统、安装步骤和构建详情请参阅各版本的发行说明。本概述介绍当前的临时会话版应用；较早的 Mac 和 Windows 版本可能有所不同。
 
-**无边框模式：** 无窗口边框地显示幻灯片。打开控制器的齿轮按钮，开启 **Frameless Output**。此设置影响观众输出窗口。
-
-**本地监视器：** 在本地屏幕上预览观众看到的幻灯片。打开控制器的齿轮按钮，点击 **Show Local Monitor**。
-
-齿轮按钮位于上方控制器截图的右上角。这两个控制项也位于 Output 菜单中。
-
-## 从旧版 Mac 应用更新
-
-此版本无法打开已保存的资料库或 .ezyslides 播放列表。如果仍需使用旧版的播放列表，请单独保留旧版应用。添加原始媒体文件即可开始新的会话。
-
-## Windows
-
-现有下载仍然可用，更新将随后推出。
-
-- [Windows x64 — 标准版](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/EzySlides-0.3.1-Windows-x64.zip)
-- [Windows x64 — 便携版](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/EzySlides-0.3.1-Windows-x64-PortableData.zip)
-- [Windows ARM64 — 标准版](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/EzySlides-0.3.1-Windows-ARM64.zip)
-- [Windows ARM64 — 便携版](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/EzySlides-0.3.1-Windows-ARM64-PortableData.zip)
-- [Windows — SHA-256 校验值](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/SHA256SUMS-Windows.txt)
-
-Windows 需要 Windows 11 25H2（内部版本 26200）或更高版本。完整解压 ZIP 文件后运行 EzySlides.exe。标准版将资料库存储在用户配置文件中；便携版将 EzySlidesData 保存在应用旁边的可写文件夹中。
+支持：**ezyslides.19dy2@aleeas.com** · [第三方声明](THIRD_PARTY_NOTICES.txt)
 
 </details>
 
 <details lang="ja" name="readme-languages">
 <summary>日本語</summary>
 
-<img src="assets/mac-0.4.0/app-icon.png" alt="EzySlides" width="128" height="128">
+<img src="assets/mac-0.4.0/app-icon.png" alt="EzySlides" width="96" height="96">
 
-# Mac 用 EzySlides
+# EzySlides
 
-バージョン 0.4.0
-
-**インストーラ更新 — 2026年12月10日：** ビルド 4 で不要なビルド情報とファイルシステムのメタデータを削除しました。アプリのバージョンは 0.4.0 のままです。
-
-最新の Mac 版は EzySlides Nano をベースとし、EzySlides のメインバージョンになりました。
-
-## 新機能
-
-- よりシンプルな UI
-- 動画編集の改善
-
-## Mac 版をダウンロード
-
-[DMG](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.4.0/EzySlides-0.4.0-macOS-ARM64.dmg) · [ZIP](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.4.0/EzySlides-0.4.0-macOS-ARM64.zip) · [SHA-256](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.4.0/SHA256SUMS-macOS.txt)
-
-Developer ID 署名済みですが、Apple の公証は受けていません。DMG を開き、EzySlides を Applications にドラッグします。ZIP の場合は展開し、アプリを Applications に移動します。macOS によってブロックされた場合は、Apple の[開き方の説明](https://support.apple.com/ja-jp/102445)を参照してください。新しい Mac の UI はまだ完全には翻訳されていません。
-
-Apple シリコン搭載 Mac、macOS 13 以降に対応。Intel Mac には対応していません。
+Mac と Windows 用のシンプルでコンパクトなスライドショーコントローラ。操作画面を隠し、観客にはすっきりした映像だけを表示できます。
 
 ## 使い始める
 
 EzySlides は既存のファイルを直接使用します。スライドやメディアをアプリ内に複製したり保存したりしません。
 
-1. スライドと動画をフォルダにまとめます。
+1. 画像と動画をフォルダにまとめます。
 2. EzySlides に追加します。
-3. スライドを並べ、動画を編集して、スライドショーを再生します。
+3. スライドを並べ、動画をトリミングして、スライドショーを再生します。
 
 セッションはアプリを閉じるまで保持されます。スライドの順序や編集内容は保存されません。元のファイルは変更されません。
 
-### スライドを追加
+## 追加と編集
 
-**Add** をクリックし、ファイルまたはフォルダを選んで、もう一度 **Add** をクリックします。フォルダをコントローラにドロップすることもできます。
+- **スライドを追加：** ファイルやフォルダを追加するか、コントローラにドラッグします。フォルダ内のファイルはファイル名順で読み込まれます。`01`、`02`、`03` などの接頭辞で順序を指定でき、追加後も並べ替えられます。
+- **動画をトリミング：** 動画を選択し、右クリック → **Edit**。トリムハンドルまたは Start/End の時刻を調整し、**Apply** をクリックします。元の動画は変更されません。
 
-![初期状態のコンパクトなコントローラと Add ボタン](assets/mac-0.4.0/add-slides.jpg)
+## 自由な表示と再生
 
-### 動画を編集
+- **出力：** 接続された任意のディスプレイに、観客用ウィンドウを通常表示または全画面表示できます。
+- **待機画面：** スライドの合間に独自のメッセージや黒い画面を表示します。
+- **フレームレス：** 観客用ウィンドウのタイトルバーと枠を隠します。端や角でサイズを変更し、内部を押したままドラッグして移動できます。
+- **ローカルモニター：** メインディスプレイが見えにくい位置や角度にあるとき、自分の画面で観客向けの映像を確認できます。
+- **再生：** スライドを個別に再生するほか、**Play All** で順番に、**Shuffle** でランダムに再生できます。
 
-動画を選択して **Edit** をクリックします。トリムハンドルをドラッグするか、Start と End の時刻を入力し、**Apply** をクリックします。
+出力とモニターの設定は、コントローラの歯車ボタンから開けます。
 
-![初期サイズのコントローラで選択した Demo Video と Edit ボタン](assets/mac-0.4.0/select-video.jpg)
+## ダウンロードとサポート
 
-起動時の標準のコンパクトなサイズで表示しています。観客用の出力ウィンドウとは別です。画像ではデモ素材と英語のボタン名を使用しています。
+[最新リリース](https://github.com/shrill3713/EzySlides-downloads/releases/latest) · [すべてのリリース](https://github.com/shrill3713/EzySlides-downloads/releases)
 
-## プレゼンテーション機能
+対応システム、インストール手順、ビルドの詳細は各リリースをご覧ください。この概要は現在のセッション形式のアプリを説明しています。以前の Mac 版や Windows 版では動作が異なる場合があります。
 
-**フレームレスモード：** ウィンドウ枠なしでスライドショーを表示します。コントローラの歯車ボタンを開き、**Frameless Output** を有効にします。観客用の出力ウィンドウに適用されます。
-
-**ローカルモニター：** 観客向けのスライドショーを手元の画面でプレビューします。コントローラの歯車ボタンを開き、**Show Local Monitor** をクリックします。
-
-歯車ボタンは上のコントローラ画像の右上にあります。どちらの機能も Output メニューから利用できます。
-
-## 以前の Mac 版から更新する場合
-
-このバージョンでは、保存済みのライブラリや .ezyslides プレイリストは開けません。保存済みプレイリストを使う場合は、以前のアプリを別に保管してください。元のメディアファイルを追加して新しいセッションを開始できます。
-
-## Windows
-
-既存のダウンロードは引き続き利用できます。更新は後日公開します。
-
-- [Windows x64 — 標準版](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/EzySlides-0.3.1-Windows-x64.zip)
-- [Windows x64 — ポータブル版](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/EzySlides-0.3.1-Windows-x64-PortableData.zip)
-- [Windows ARM64 — 標準版](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/EzySlides-0.3.1-Windows-ARM64.zip)
-- [Windows ARM64 — ポータブル版](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/EzySlides-0.3.1-Windows-ARM64-PortableData.zip)
-- [Windows — SHA-256 チェックサム](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/SHA256SUMS-Windows.txt)
-
-Windows 11 25H2（ビルド 26200）以降が必要です。ZIP 全体を展開し、EzySlides.exe を実行します。標準版はユーザープロファイルにライブラリを保存します。ポータブル版はアプリと同じ書き込み可能なフォルダに EzySlidesData を保存します。
+サポート：**ezyslides.19dy2@aleeas.com** · [サードパーティのライセンス情報](THIRD_PARTY_NOTICES.txt)
 
 </details>
 
 <details lang="ko" name="readme-languages">
 <summary>한국어</summary>
 
-<img src="assets/mac-0.4.0/app-icon.png" alt="EzySlides" width="128" height="128">
+<img src="assets/mac-0.4.0/app-icon.png" alt="EzySlides" width="96" height="96">
 
-# Mac용 EzySlides
+# EzySlides
 
-버전 0.4.0
-
-**설치 패키지 수정 — 2026년 12월 10일:** 빌드 4에서 불필요한 빌드 및 파일 시스템 메타데이터를 제거했습니다. 앱 버전은 0.4.0으로 유지됩니다.
-
-최신 Mac 버전은 EzySlides Nano를 기반으로 하며, 이제 EzySlides의 기본 버전입니다.
-
-## 새로운 기능
-
-- 더 간단한 UI
-- 향상된 동영상 편집
-
-## Mac용 다운로드
-
-[DMG](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.4.0/EzySlides-0.4.0-macOS-ARM64.dmg) · [ZIP](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.4.0/EzySlides-0.4.0-macOS-ARM64.zip) · [SHA-256](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.4.0/SHA256SUMS-macOS.txt)
-
-Developer ID로 서명되었지만 Apple의 공증을 받지 않았습니다. DMG를 열고 EzySlides를 Applications로 드래그하세요. ZIP은 압축을 해제한 다음 앱을 Applications로 옮기세요. macOS가 앱을 차단하면 Apple의 [앱 열기 안내](https://support.apple.com/ko-kr/102445)를 따르세요. 새 Mac 인터페이스는 아직 완전히 번역되지 않았습니다.
-
-Apple Silicon Mac과 macOS 13 이상이 필요합니다. Intel Mac은 지원하지 않습니다.
+Mac과 Windows를 위한 간단하고 작은 슬라이드쇼 컨트롤러입니다. 조작 화면은 숨기고 관객에게는 깔끔한 화면만 보여 주세요.
 
 ## 시작하기
 
 EzySlides는 기존 파일을 직접 사용합니다. 슬라이드나 미디어를 앱 내부에 복제하거나 저장하지 않습니다.
 
-1. 슬라이드와 동영상을 폴더에 정리합니다.
+1. 이미지와 동영상을 폴더에 정리합니다.
 2. EzySlides에 추가합니다.
-3. 슬라이드를 정렬하고 동영상을 편집한 다음 슬라이드쇼를 재생합니다.
+3. 슬라이드를 정렬하고 동영상을 자른 다음 슬라이드쇼를 재생합니다.
 
 세션은 앱을 닫을 때까지만 유지됩니다. 슬라이드 순서와 편집 내용은 저장되지 않습니다. 원본 파일은 변경되지 않습니다.
 
-### 슬라이드 추가
+## 추가 및 편집
 
-**Add**를 클릭하고 파일이나 폴더를 선택한 다음 **Add**를 클릭합니다. 폴더를 컨트롤러에 끌어다 놓을 수도 있습니다.
+- **슬라이드 추가:** 파일이나 폴더를 추가하거나 컨트롤러로 끌어다 놓으세요. 폴더 안의 파일은 파일 이름순으로 불러옵니다. `01`, `02`, `03` 같은 접두어로 순서를 지정하고, 추가한 뒤에도 순서를 바꿀 수 있습니다.
+- **동영상 자르기:** 동영상을 선택하고 마우스 오른쪽 버튼 → **Edit**를 누르세요. 자르기 핸들이나 Start/End 시간을 조정한 뒤 **Apply**를 누르세요. 원본 동영상은 변경되지 않습니다.
 
-![기본 크기의 간결한 컨트롤러와 Add 버튼](assets/mac-0.4.0/add-slides.jpg)
+## 원하는 방식으로 발표
 
-### 동영상 편집
+- **출력:** 연결된 어떤 디스플레이에서든 관객 창을 창 모드 또는 전체 화면으로 표시하세요.
+- **대기 화면:** 슬라이드 사이에 원하는 메시지나 검은 화면을 표시하세요.
+- **테두리 없는 모드:** 관객 창의 제목 표시줄과 테두리를 숨깁니다. 가장자리나 모서리에서 크기를 조절하고, 창 안을 누른 채 드래그하여 이동하세요.
+- **로컬 모니터:** 주 디스플레이가 잘 보이지 않거나 비스듬한 각도에 있을 때 내 화면에서 관객 출력을 확인하세요.
+- **재생:** 슬라이드를 개별 재생하거나, **Play All**로 순서대로, **Shuffle**로 무작위 재생하세요.
 
-동영상을 선택한 다음 **Edit**를 클릭합니다. 자르기 핸들을 드래그하거나 Start와 End 시간을 입력한 다음 **Apply**를 클릭합니다.
+출력 및 모니터 옵션은 컨트롤러의 톱니바퀴 버튼에서 사용할 수 있습니다.
 
-![기본 크기 컨트롤러에서 선택한 Demo Video와 Edit 버튼](assets/mac-0.4.0/select-video.jpg)
+## 다운로드 및 도움말
 
-컨트롤러는 기본 실행 크기로 표시되며 관객 출력 창과 별개입니다. 스크린샷은 데모 미디어와 영어 버튼 이름을 사용합니다.
+[최신 릴리스](https://github.com/shrill3713/EzySlides-downloads/releases/latest) · [모든 릴리스](https://github.com/shrill3713/EzySlides-downloads/releases)
 
-## 프레젠테이션 기능
+지원 시스템, 설치 방법, 빌드 정보는 각 릴리스를 확인하세요. 이 개요는 현재의 세션 기반 앱을 설명합니다. 이전 Mac 및 Windows 버전은 동작이 다를 수 있습니다.
 
-**테두리 없는 모드:** 창 테두리 없이 슬라이드쇼를 표시합니다. 컨트롤러의 톱니바퀴 버튼을 열고 **Frameless Output**을 켭니다. 이 설정은 관객 출력 창에 적용됩니다.
-
-**로컬 모니터:** 로컬 화면에서 관객에게 표시되는 슬라이드쇼를 미리 봅니다. 컨트롤러의 톱니바퀴 버튼을 열고 **Show Local Monitor**를 클릭합니다.
-
-톱니바퀴 버튼은 위 컨트롤러 스크린샷의 오른쪽 위에 있습니다. 두 기능은 Output 메뉴에서도 사용할 수 있습니다.
-
-## 이전 Mac 앱에서 업데이트
-
-이 버전에서는 저장된 라이브러리나 .ezyslides 재생목록을 열 수 없습니다. 저장된 재생목록이 계속 필요하면 이전 앱을 별도로 보관하세요. 원본 미디어 파일을 추가해 새 세션을 시작할 수 있습니다.
-
-## Windows
-
-기존 다운로드는 계속 사용할 수 있습니다. 업데이트는 추후 제공됩니다.
-
-- [Windows x64 — 일반 버전](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/EzySlides-0.3.1-Windows-x64.zip)
-- [Windows x64 — 포터블 버전](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/EzySlides-0.3.1-Windows-x64-PortableData.zip)
-- [Windows ARM64 — 일반 버전](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/EzySlides-0.3.1-Windows-ARM64.zip)
-- [Windows ARM64 — 포터블 버전](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/EzySlides-0.3.1-Windows-ARM64-PortableData.zip)
-- [Windows — SHA-256 체크섬](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/SHA256SUMS-Windows.txt)
-
-Windows 11 25H2(빌드 26200) 이상이 필요합니다. ZIP 전체를 압축 해제하고 EzySlides.exe를 실행하세요. 일반 버전은 사용자 프로필에 라이브러리를 저장합니다. 포터블 버전은 앱 옆의 쓰기 가능한 폴더에 EzySlidesData를 저장합니다.
+지원: **ezyslides.19dy2@aleeas.com** · [타사 고지](THIRD_PARTY_NOTICES.txt)
 
 </details>
 
 <details lang="ru" name="readme-languages">
 <summary>Русский</summary>
 
-<img src="assets/mac-0.4.0/app-icon.png" alt="EzySlides" width="128" height="128">
+<img src="assets/mac-0.4.0/app-icon.png" alt="EzySlides" width="96" height="96">
 
-# EzySlides для Mac
+# EzySlides
 
-Версия 0.4.0
-
-**Обновление установщиков — 10 декабря 2026 г.:** В сборке 4 удалены ненужные метаданные сборки и файловой системы. Версия приложения остаётся 0.4.0.
-
-Новая версия для Mac основана на EzySlides Nano и теперь является основной версией EzySlides.
-
-## Что нового
-
-- Более простой интерфейс
-- Улучшенное редактирование видео
-
-## Скачать для Mac
-
-[DMG](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.4.0/EzySlides-0.4.0-macOS-ARM64.dmg) · [ZIP](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.4.0/EzySlides-0.4.0-macOS-ARM64.zip) · [SHA-256](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.4.0/SHA256SUMS-macOS.txt)
-
-Подписано Developer ID, но не нотарифицировано Apple. Откройте DMG и перетащите EzySlides в Applications. Для ZIP распакуйте архив и переместите приложение в Applications. Если macOS блокирует приложение, следуйте [инструкции Apple](https://support.apple.com/ru-ru/102445). Новый интерфейс Mac пока переведён не полностью.
-
-Для Mac с Apple Silicon и macOS 13 или новее. Mac с процессорами Intel не поддерживаются.
+Простой и компактный контроллер слайд-шоу для Mac и Windows. Скрывайте элементы управления и показывайте зрителям только нужный контент.
 
 ## Начало работы
 
 EzySlides использует ваши существующие файлы напрямую. Приложение не дублирует и не хранит внутри себя слайды или медиафайлы.
 
-1. Соберите слайды и видео в папку.
+1. Соберите изображения и видео в папку.
 2. Добавьте их в EzySlides.
-3. Упорядочьте слайды, отредактируйте видео и запустите слайд-шоу.
+3. Упорядочьте слайды, обрежьте видео и запустите слайд-шоу.
 
-Сеанс сохраняется только до закрытия приложения. Порядок слайдов и правки не сохраняются. Исходные файлы остаются без изменений.
+Сеанс длится до закрытия приложения. Порядок слайдов и правки не сохраняются. Исходные файлы остаются без изменений.
 
-### Добавление слайдов
+## Добавление и редактирование
 
-Нажмите **Add**, выберите файлы или папку и снова нажмите **Add**. Также можно перетащить папку в окно контроллера.
+- **Добавление слайдов:** Добавьте файлы или папку либо перетащите их в контроллер. Файлы из папки загружаются по имени. Используйте префиксы `01`, `02`, `03` для нужного порядка; после добавления слайды можно переставлять.
+- **Обрезка видео:** Выберите видео, нажмите правую кнопку мыши → **Edit**, настройте границы обрезки или время Start/End и нажмите **Apply**. Исходное видео не изменяется.
 
-![Компактный контроллер при запуске и кнопка Add](assets/mac-0.4.0/add-slides.jpg)
+## Настройка показа
 
-### Редактирование видео
+- **Вывод:** Разместите окно для зрителей на любом подключённом дисплее, в оконном или полноэкранном режиме.
+- **Ожидание:** Показывайте своё сообщение или чёрный экран между слайдами.
+- **Режим без рамки:** Скройте заголовок и рамку окна для зрителей. Меняйте размер за края или углы; для перемещения нажмите внутри окна и перетащите его.
+- **Локальный монитор:** Следите за изображением для зрителей на своём экране, когда основной дисплей плохо виден или находится под углом.
+- **Воспроизведение:** Запускайте отдельные слайды, **Play All** для показа по порядку или **Shuffle** для случайного порядка.
 
-Выберите видео и нажмите **Edit**. Перетащите маркеры обрезки или введите время Start и End, затем нажмите **Apply**.
+Настройки вывода и монитора доступны через кнопку с шестерёнкой в контроллере.
 
-![Контроллер стандартного размера с выбранным Demo Video и кнопкой Edit](assets/mac-0.4.0/select-video.jpg)
+## Загрузки и помощь
 
-Контроллер показан в стандартном компактном размере, отдельно от окна вывода для зрителей. На снимках используются демонстрационные материалы и английские названия кнопок.
+[Последний выпуск](https://github.com/shrill3713/EzySlides-downloads/releases/latest) · [Все выпуски](https://github.com/shrill3713/EzySlides-downloads/releases)
 
-## Функции показа
+Поддерживаемые системы, инструкции по установке и сведения о сборке указаны в каждом выпуске. Этот обзор описывает текущее приложение с временными сеансами; предыдущие версии для Mac и Windows могут работать иначе.
 
-**Режим без рамки:** Показ слайд-шоу без рамки окна. Нажмите кнопку с шестерёнкой в контроллере и включите **Frameless Output**. Настройка применяется к окну вывода для зрителей.
-
-**Локальный монитор:** Предварительный просмотр слайд-шоу для зрителей на вашем экране. Нажмите кнопку с шестерёнкой в контроллере, затем **Show Local Monitor**.
-
-Кнопка с шестерёнкой находится справа вверху на снимке контроллера выше. Обе функции также доступны в меню Output.
-
-## Обновление с предыдущей версии для Mac
-
-Эта версия не открывает сохранённые библиотеки и плейлисты .ezyslides. Если они вам нужны, сохраните отдельную копию предыдущего приложения. Добавьте исходные медиафайлы, чтобы начать новый сеанс.
-
-## Windows
-
-Существующие загрузки остаются доступны. Обновления появятся позже.
-
-- [Windows x64 — Стандартная](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/EzySlides-0.3.1-Windows-x64.zip)
-- [Windows x64 — Портативная](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/EzySlides-0.3.1-Windows-x64-PortableData.zip)
-- [Windows ARM64 — Стандартная](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/EzySlides-0.3.1-Windows-ARM64.zip)
-- [Windows ARM64 — Портативная](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/EzySlides-0.3.1-Windows-ARM64-PortableData.zip)
-- [Windows — Контрольные суммы SHA-256](https://github.com/shrill3713/EzySlides-downloads/releases/download/v0.3.1/SHA256SUMS-Windows.txt)
-
-Требуется Windows 11 25H2 (сборка 26200) или новее. Распакуйте ZIP целиком и запустите EzySlides.exe. Стандартная версия хранит библиотеку в профиле пользователя, а портативная — в папке EzySlidesData рядом с приложением. Эта папка должна быть доступна для записи.
+Поддержка: **ezyslides.19dy2@aleeas.com** · [Уведомления о сторонних компонентах](THIRD_PARTY_NOTICES.txt)
 
 </details>
