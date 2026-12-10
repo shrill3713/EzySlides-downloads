@@ -6,6 +6,4 @@ EzySlides 支持 .ezyslides 播放列表文件。请将便携版解压到可写�
 
 [Mac / Windows · Standard / Portable](README.zh-Hans.md)
 
-https://shrill3713.github.io/EzySlides-downloads/
-
 ezyslides.19dy2@aleeas.com

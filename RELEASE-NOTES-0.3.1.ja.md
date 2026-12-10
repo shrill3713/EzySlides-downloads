@@ -6,6 +6,4 @@ EzySlidesは.ezyslides形式のプレイリストに対応しています。ポ�
 
 [Mac / Windows · Standard / Portable](README.ja.md)
 
-https://shrill3713.github.io/EzySlides-downloads/
-
 ezyslides.19dy2@aleeas.com

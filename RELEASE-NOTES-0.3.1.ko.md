@@ -6,6 +6,4 @@ EzySlides는 .ezyslides 재생목록 파일을 지원합니다. 포터블 버전
 
 [Mac / Windows · Standard / Portable](README.ko.md)
 
-https://shrill3713.github.io/EzySlides-downloads/
-
 ezyslides.19dy2@aleeas.com

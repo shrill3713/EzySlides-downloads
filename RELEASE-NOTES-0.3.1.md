@@ -6,6 +6,4 @@ EzySlides supports .ezyslides playlist files. Extract Portable into a writable f
 
 [Mac / Windows · Standard / Portable](README.md)
 
-https://shrill3713.github.io/EzySlides-downloads/
-
 ezyslides.19dy2@aleeas.com
