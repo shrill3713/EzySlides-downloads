@@ -7,6 +7,8 @@
 - Improved video trimming.
 - Bug fixes.
 
+Windows x64 is for 64-bit Intel and AMD processors.
+
 Windows ARM64 has only been tested in a virtual machine. Translations have not been fully verified.
 
 </details>
@@ -19,6 +21,8 @@ Windows ARM64 has only been tested in a virtual machine. Translations have not b
 - 更简洁的界面。
 - 改进的视频裁剪。
 - 错误修复。
+
+Windows x64 适用于 Intel 和 AMD 的 64 位处理器。
 
 Windows ARM64 仅在虚拟机中测试过。翻译尚未经过完整验证。
 
@@ -33,6 +37,8 @@ Windows ARM64 仅在虚拟机中测试过。翻译尚未经过完整验证。
 - 動画トリミングの改善。
 - 不具合の修正。
 
+Windows x64 は Intel および AMD の64ビットプロセッサ向けです。
+
 Windows ARM64 は仮想マシンでのみテストしています。翻訳は十分に検証されていません。
 
 </details>
@@ -46,6 +52,8 @@ Windows ARM64 は仮想マシンでのみテストしています。翻訳は十
 - 개선된 동영상 트리밍.
 - 버그 수정.
 
+Windows x64는 Intel 및 AMD의 64비트 프로세서용입니다.
+
 Windows ARM64는 가상 머신에서만 테스트했습니다. 번역은 충분히 검증되지 않았습니다.
 
 </details>
@@ -58,6 +66,8 @@ Windows ARM64는 가상 머신에서만 테스트했습니다. 번역은 충분�
 - Более простой интерфейс.
 - Улучшенная обрезка видео.
 - Исправления ошибок.
+
+Версия для Windows x64 предназначена для 64-разрядных процессоров Intel и AMD.
 
 Версия для Windows ARM64 протестирована только в виртуальной машине. Переводы проверены не полностью.
 
