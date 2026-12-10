@@ -217,3 +217,7 @@ EzySlides использует ваши существующие файлы на
 Поддержка: **ezyslides.19dy2@aleeas.com** · [Уведомления о сторонних компонентах](THIRD_PARTY_NOTICES.txt)
 
 </details>
+
+## Documentation and release notes
+
+[Browse documentation and release notes](documentation/README.md), including language editions and previous versions.
