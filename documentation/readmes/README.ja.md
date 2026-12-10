@@ -1,7 +1,7 @@
 <details lang="en" name="readme-languages">
 <summary>English</summary>
 
-<img src="assets/mac-0.4.0/app-icon.png" alt="EzySlides" width="96" height="96">
+<img src="../../assets/mac-0.4.0/app-icon.png" alt="EzySlides" width="96" height="96">
 
 # EzySlides
 
@@ -38,14 +38,14 @@ Output and monitor options are available from the controller's gear button.
 
 See each release for supported systems, installation instructions, and build details. This overview describes the current session-based app; older Mac and Windows releases may behave differently.
 
-Support: **ezyslides.19dy2@aleeas.com** · [Third-party notices](THIRD_PARTY_NOTICES.txt)
+Support: **ezyslides.19dy2@aleeas.com** · [Third-party notices](../../THIRD_PARTY_NOTICES.txt)
 
 </details>
 
-<details lang="zh-Hans" name="readme-languages" open>
+<details lang="zh-Hans" name="readme-languages">
 <summary>简体中文</summary>
 
-<img src="assets/mac-0.4.0/app-icon.png" alt="EzySlides" width="96" height="96">
+<img src="../../assets/mac-0.4.0/app-icon.png" alt="EzySlides" width="96" height="96">
 
 # EzySlides
 
@@ -82,14 +82,14 @@ EzySlides 直接使用您现有的文件，不会在应用内复制或存储幻�
 
 支持的系统、安装步骤和构建详情请参阅各版本的发行说明。本概述介绍当前的临时会话版应用；较早的 Mac 和 Windows 版本可能有所不同。
 
-支持：**ezyslides.19dy2@aleeas.com** · [第三方声明](THIRD_PARTY_NOTICES.txt)
+支持：**ezyslides.19dy2@aleeas.com** · [第三方声明](../../THIRD_PARTY_NOTICES.txt)
 
 </details>
 
-<details lang="ja" name="readme-languages">
+<details lang="ja" name="readme-languages" open>
 <summary>日本語</summary>
 
-<img src="assets/mac-0.4.0/app-icon.png" alt="EzySlides" width="96" height="96">
+<img src="../../assets/mac-0.4.0/app-icon.png" alt="EzySlides" width="96" height="96">
 
 # EzySlides
 
@@ -126,14 +126,14 @@ EzySlides は既存のファイルを直接使用します。スライドやメ�
 
 対応システム、インストール手順、ビルドの詳細は各リリースをご覧ください。この概要は現在のセッション形式のアプリを説明しています。以前の Mac 版や Windows 版では動作が異なる場合があります。
 
-サポート：**ezyslides.19dy2@aleeas.com** · [サードパーティのライセンス情報](THIRD_PARTY_NOTICES.txt)
+サポート：**ezyslides.19dy2@aleeas.com** · [サードパーティのライセンス情報](../../THIRD_PARTY_NOTICES.txt)
 
 </details>
 
 <details lang="ko" name="readme-languages">
 <summary>한국어</summary>
 
-<img src="assets/mac-0.4.0/app-icon.png" alt="EzySlides" width="96" height="96">
+<img src="../../assets/mac-0.4.0/app-icon.png" alt="EzySlides" width="96" height="96">
 
 # EzySlides
 
@@ -170,14 +170,14 @@ EzySlides는 기존 파일을 직접 사용합니다. 슬라이드나 미디어�
 
 지원 시스템, 설치 방법, 빌드 정보는 각 릴리스를 확인하세요. 이 개요는 현재의 세션 기반 앱을 설명합니다. 이전 Mac 및 Windows 버전은 동작이 다를 수 있습니다.
 
-지원: **ezyslides.19dy2@aleeas.com** · [타사 고지](THIRD_PARTY_NOTICES.txt)
+지원: **ezyslides.19dy2@aleeas.com** · [타사 고지](../../THIRD_PARTY_NOTICES.txt)
 
 </details>
 
 <details lang="ru" name="readme-languages">
 <summary>Русский</summary>
 
-<img src="assets/mac-0.4.0/app-icon.png" alt="EzySlides" width="96" height="96">
+<img src="../../assets/mac-0.4.0/app-icon.png" alt="EzySlides" width="96" height="96">
 
 # EzySlides
 
@@ -214,6 +214,6 @@ EzySlides использует ваши существующие файлы на
 
 Поддерживаемые системы, инструкции по установке и сведения о сборке указаны в каждом выпуске. Этот обзор описывает текущее приложение с временными сеансами; предыдущие версии для Mac и Windows могут работать иначе.
 
-Поддержка: **ezyslides.19dy2@aleeas.com** · [Уведомления о сторонних компонентах](THIRD_PARTY_NOTICES.txt)
+Поддержка: **ezyslides.19dy2@aleeas.com** · [Уведомления о сторонних компонентах](../../THIRD_PARTY_NOTICES.txt)
 
 </details>
