@@ -9,3 +9,11 @@
 .downloads-hero{display:grid;grid-template-columns:1.15fr 1fr;gap:64px;align-items:center;padding-bottom:60px}.download-panel{background:#f0f5f4;border:1px solid #d4e1df;border-radius:16px;padding:32px}.download-panel h2{font-size:32px}.release-label{font-size:14px;font-weight:700;color:var(--coral);letter-spacing:.08em}.download-panel .button{margin-bottom:20px}.download-panel .small:last-child{margin-bottom:0}.download-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:32px 0}.download-card{padding:26px;border:1px solid var(--line);border-top:3px solid #d64d46;border-radius:10px}.download-card h3{font-size:24px}.download-card p:last-child{margin-bottom:0}.package-list{margin-top:30px}.table-scroll{overflow-x:auto;max-width:100%;border:1px solid var(--line);border-radius:8px}.table-scroll table{width:100%;border-collapse:collapse;text-align:left}.table-scroll th,.table-scroll td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}.table-scroll code{white-space:nowrap;font-size:14px}.command{display:block;overflow-wrap:anywhere;background:#f2f6f7;padding:16px;border-radius:8px;margin:0 0 24px;font-size:15px}.section[id]{scroll-margin-top:24px}.download-panel .small a{font-size:15px}header nav a{white-space:nowrap}.jump a{max-width:100%;white-space:normal;overflow-wrap:anywhere}@media(max-width:900px){.downloads-hero{grid-template-columns:1fr;gap:26px}.download-grid{grid-template-columns:1fr}.downloads-hero h1{max-width:680px}}@media(max-width:720px){.download-panel{padding:24px}.download-panel h2{font-size:28px}.download-card{padding:22px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 
 html[lang="ru"] h1,html[lang="ru"] h2,html[lang="ru"] h3{overflow-wrap:anywhere;hyphens:auto}
+
+/* Native Mac release guide: compact captures and mutually exclusive language groups. */
+.mac-release-guide { padding-block: 32px; }
+.mac-release-guide > details { border: 1px solid #d9dce3; border-radius: 14px; padding: 20px; margin: 14px 0; }
+.mac-release-guide > details > summary { cursor: pointer; font-size: 1.15rem; font-weight: 650; }
+.mac-release-guide img { display: block; width: 300px; max-width: 100%; height: auto; margin-block: 24px; border-radius: 12px; }
+.mac-release-guide h1 { font-size: clamp(2rem, 5vw, 3.5rem); }
+.mac-release-guide h2, .mac-release-guide h3 { margin-top: 32px; }
