@@ -1,9 +1,13 @@
 <details lang="en" name="readme-languages">
 <summary>English</summary>
 
+<img src="assets/mac-0.4.0/app-icon.png" alt="EzySlides" width="128" height="128">
+
 # EzySlides for Mac
 
 Version 0.4.0
+
+**Installer revision — 10 December 2026:** Build 4 removes unnecessary build and filesystem metadata. App version remains 0.4.0.
 
 The latest Mac version is based on EzySlides Nano, now the main version of EzySlides.
 
@@ -42,7 +46,7 @@ Select a video, then click **Edit**. Drag the trim handles or enter Start and En
 
 ![Default compact controller with Demo Video selected and Edit access point](assets/mac-0.4.0/select-video.jpg)
 
-The app interface currently uses the name EzySlides. These genuine captures use generic demonstration media. The controller is shown at its default compact launch size, separate from the audience output window. Button names below match the English interface shown.
+Shown at its default compact size, separate from the audience output window. Screenshots use demo media and English button labels.
 
 ## Presentation features
 
@@ -73,9 +77,13 @@ Windows requires Windows 11 25H2 (build 26200) or later. Extract the whole ZIP a
 <details lang="zh-Hans" name="readme-languages">
 <summary>简体中文</summary>
 
+<img src="assets/mac-0.4.0/app-icon.png" alt="EzySlides" width="128" height="128">
+
 # 适用于 Mac 的 EzySlides
 
 版本 0.4.0
+
+**安装包修订 — 2026年12月10日：** 构建 4 移除了不必要的构建及文件系统元数据。应用版本仍为 0.4.0。
 
 最新的 Mac 版本以 EzySlides Nano 为基础，现已成为 EzySlides 的主版本。
 
@@ -114,7 +122,7 @@ EzySlides 直接使用您现有的文件，不会在应用内复制或存储幻�
 
 ![默认紧凑控制器中选中的 Demo Video 及 Edit 按钮](assets/mac-0.4.0/select-video.jpg)
 
-应用界面目前使用 EzySlides 这一名称。这些真实截图仅使用通用演示素材。控制器以默认启动时的紧凑大小显示，与观众输出窗口分开。以下按钮名称与截图中的英文界面一致。
+控制器以默认紧凑大小显示，与观众输出窗口分开。截图使用演示素材和英文按钮名称。
 
 ## 演示功能
 
@@ -145,9 +153,13 @@ Windows 需要 Windows 11 25H2（内部版本 26200）或更高版本。完整�
 <details lang="ja" name="readme-languages" open>
 <summary>日本語</summary>
 
+<img src="assets/mac-0.4.0/app-icon.png" alt="EzySlides" width="128" height="128">
+
 # Mac 用 EzySlides
 
 バージョン 0.4.0
+
+**インストーラ更新 — 2026年12月10日：** ビルド 4 で不要なビルド情報とファイルシステムのメタデータを削除しました。アプリのバージョンは 0.4.0 のままです。
 
 最新の Mac 版は EzySlides Nano をベースとし、EzySlides のメインバージョンになりました。
 
@@ -186,7 +198,7 @@ EzySlides は既存のファイルを直接使用します。スライドやメ�
 
 ![初期サイズのコントローラで選択した Demo Video と Edit ボタン](assets/mac-0.4.0/select-video.jpg)
 
-アプリの画面上の名称は現在 EzySlides です。実際のアプリ画面を、汎用のデモ素材だけで撮影しています。コントローラは起動時の標準のコンパクトなサイズで、観客用の出力ウィンドウとは別に表示しています。以下のボタン名は画像の英語 UI に合わせています。
+起動時の標準のコンパクトなサイズで表示しています。観客用の出力ウィンドウとは別です。画像ではデモ素材と英語のボタン名を使用しています。
 
 ## プレゼンテーション機能
 
@@ -217,9 +229,13 @@ Windows 11 25H2（ビルド 26200）以降が必要です。ZIP 全体を展開�
 <details lang="ko" name="readme-languages">
 <summary>한국어</summary>
 
+<img src="assets/mac-0.4.0/app-icon.png" alt="EzySlides" width="128" height="128">
+
 # Mac용 EzySlides
 
 버전 0.4.0
+
+**설치 패키지 수정 — 2026년 12월 10일:** 빌드 4에서 불필요한 빌드 및 파일 시스템 메타데이터를 제거했습니다. 앱 버전은 0.4.0으로 유지됩니다.
 
 최신 Mac 버전은 EzySlides Nano를 기반으로 하며, 이제 EzySlides의 기본 버전입니다.
 
@@ -258,7 +274,7 @@ EzySlides는 기존 파일을 직접 사용합니다. 슬라이드나 미디어�
 
 ![기본 크기 컨트롤러에서 선택한 Demo Video와 Edit 버튼](assets/mac-0.4.0/select-video.jpg)
 
-앱 인터페이스에는 현재 EzySlides라는 이름이 표시됩니다. 실제 앱 화면을 일반 데모 미디어만 사용해 캡처했습니다. 컨트롤러는 기본 실행 크기의 간결한 창으로 표시되며 관객 출력 창과 별개입니다. 아래 버튼 이름은 스크린샷의 영어 인터페이스와 일치합니다.
+컨트롤러는 기본 실행 크기로 표시되며 관객 출력 창과 별개입니다. 스크린샷은 데모 미디어와 영어 버튼 이름을 사용합니다.
 
 ## 프레젠테이션 기능
 
@@ -289,9 +305,13 @@ Windows 11 25H2(빌드 26200) 이상이 필요합니다. ZIP 전체를 압축 �
 <details lang="ru" name="readme-languages">
 <summary>Русский</summary>
 
+<img src="assets/mac-0.4.0/app-icon.png" alt="EzySlides" width="128" height="128">
+
 # EzySlides для Mac
 
 Версия 0.4.0
+
+**Обновление установщиков — 10 декабря 2026 г.:** В сборке 4 удалены ненужные метаданные сборки и файловой системы. Версия приложения остаётся 0.4.0.
 
 Новая версия для Mac основана на EzySlides Nano и теперь является основной версией EzySlides.
 
@@ -330,7 +350,7 @@ EzySlides использует ваши существующие файлы на
 
 ![Контроллер стандартного размера с выбранным Demo Video и кнопкой Edit](assets/mac-0.4.0/select-video.jpg)
 
-В интерфейсе приложение пока называется EzySlides. Это настоящие снимки приложения с нейтральными демонстрационными материалами. Контроллер показан в стандартном компактном размере при запуске, отдельно от окна вывода для зрителей. Названия кнопок ниже соответствуют английскому интерфейсу на снимках.
+Контроллер показан в стандартном компактном размере, отдельно от окна вывода для зрителей. На снимках используются демонстрационные материалы и английские названия кнопок.
 
 ## Функции показа
 
