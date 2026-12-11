@@ -220,4 +220,4 @@ EzySlides использует ваши существующие файлы на
 
 ## Documentation and release notes
 
-[Browse documentation and release notes](documentation/README.md), including language editions and previous versions.
+[Browse documentation and release notes](documentation/README.md), including notes for previous versions.
