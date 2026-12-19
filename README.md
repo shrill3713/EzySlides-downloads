@@ -38,6 +38,13 @@ Output and monitor options are available from the controller's gear button.
 
 See each release for supported systems, installation instructions, and build details. This overview describes the current session-based app; older Mac and Windows releases may behave differently.
 
+### Install EzySlides
+
+Download the package and its checksum file from the same GitHub release. In the commands below, replace the example filename with the name of the file you downloaded and run the command from your download folder. Continue only if the SHA-256 value matches the line for that filename in the checksum file.
+
+- **Mac (Apple Silicon).** Download the DMG and `SHA256SUMS-macOS.txt`. In Terminal, run `shasum -a 256 "downloaded-file.dmg"`. Once the checksum matches, open the DMG, drag EzySlides to **Applications**, and open the app from there. If macOS blocks the first launch, open **System Settings → Privacy & Security**, choose **Open Anyway** if offered, and confirm.
+- **Windows.** Download the ZIP for your PC (x64 or ARM64) and `SHA256SUMS-Windows.txt`. In PowerShell, run `Get-FileHash -Algorithm SHA256 -LiteralPath '.\downloaded-file.zip'`. Once the checksum matches, extract the entire ZIP and open `EzySlides.exe` from the extracted folder. If SmartScreen shows **Windows protected your PC**, choose **More info → Run anyway** if offered.
+
 Support: **ezyslides.19dy2@aleeas.com** · [Third-party notices](THIRD_PARTY_NOTICES.txt)
 
 </details>
@@ -81,6 +88,13 @@ EzySlides 直接使用您现有的文件，不会在应用内复制或存储幻�
 [最新版本](https://github.com/shrill3713/EzySlides-downloads/releases/latest) · [所有版本](https://github.com/shrill3713/EzySlides-downloads/releases)
 
 支持的系统、安装步骤和构建详情请参阅各版本的发行说明。本概述介绍当前的临时会话版应用；较早的 Mac 和 Windows 版本可能有所不同。
+
+### 安装 EzySlides
+
+从同一个 GitHub 发行版本下载安装包和校验文件。将下面命令中的示例文件名替换为实际下载的文件名，然后在下载目录中运行命令。只有当 SHA-256 值与校验文件中对应文件名的值一致时，才继续安装。
+
+- **Mac（Apple 芯片）。** 下载 DMG 和 `SHA256SUMS-macOS.txt`。在终端中运行 `shasum -a 256 "downloaded-file.dmg"`。校验通过后，打开 DMG，将 EzySlides 拖到**应用程序**文件夹，再从该文件夹打开应用。如果 macOS 阻止首次启动，请打开**系统设置 → 隐私与安全性**。如果显示**仍要打开**（Open Anyway），请点击并确认。
+- **Windows。** 下载适合电脑的 ZIP（x64 或 ARM64）和 `SHA256SUMS-Windows.txt`。在 PowerShell 中运行 `Get-FileHash -Algorithm SHA256 -LiteralPath '.\downloaded-file.zip'`。校验通过后，解压整个 ZIP，再从解压后的文件夹运行 `EzySlides.exe`。如果 SmartScreen 显示 **Windows 已保护你的电脑**，且提供继续选项，请选择**更多信息 → 仍要运行**（More info → Run anyway）。
 
 支持：**ezyslides.19dy2@aleeas.com** · [第三方声明](THIRD_PARTY_NOTICES.txt)
 
@@ -126,6 +140,13 @@ EzySlides は既存のファイルを直接使用します。スライドやメ�
 
 対応システム、インストール手順、ビルドの詳細は各リリースをご覧ください。この概要は現在のセッション形式のアプリを説明しています。以前の Mac 版や Windows 版では動作が異なる場合があります。
 
+### EzySlides をインストールする
+
+同じ GitHub リリースからパッケージとチェックサムファイルをダウンロードします。以下のコマンドのファイル名を実際にダウンロードしたファイル名に置き換え、ダウンロード先のフォルダで実行します。SHA-256 の値がチェックサムファイルの該当する行と一致したら、先に進みます。
+
+- **Mac（Apple シリコン）。** DMG と `SHA256SUMS-macOS.txt` をダウンロードします。ターミナルで `shasum -a 256 "downloaded-file.dmg"` を実行します。一致したら DMG を開き、EzySlides を**アプリケーション**フォルダにドラッグして、そこから開きます。初回起動がブロックされた場合は、**システム設定 → プライバシーとセキュリティ**で**このまま開く**（Open Anyway）が表示されたら選択し、確認します。
+- **Windows。** PC に合った ZIP（x64 または ARM64）と `SHA256SUMS-Windows.txt` をダウンロードします。PowerShell で `Get-FileHash -Algorithm SHA256 -LiteralPath '.\downloaded-file.zip'` を実行します。一致したら ZIP 全体を展開し、展開先から `EzySlides.exe` を開きます。SmartScreen に **Windows によって PC が保護されました**と表示されたら、選択肢がある場合は**詳細情報 → 実行**（More info → Run anyway）を選びます。
+
 サポート：**ezyslides.19dy2@aleeas.com** · [サードパーティのライセンス情報](THIRD_PARTY_NOTICES.txt)
 
 </details>
@@ -170,6 +191,13 @@ EzySlides는 기존 파일을 직접 사용합니다. 슬라이드나 미디어�
 
 지원 시스템, 설치 방법, 빌드 정보는 각 릴리스를 확인하세요. 이 개요는 현재의 세션 기반 앱을 설명합니다. 이전 Mac 및 Windows 버전은 동작이 다를 수 있습니다.
 
+### EzySlides 설치
+
+같은 GitHub 릴리스에서 패키지와 체크섬 파일을 다운로드하세요. 아래 명령의 예시 파일 이름을 실제로 다운로드한 파일 이름으로 바꾸고 다운로드한 폴더에서 실행하세요. SHA-256 값이 체크섬 파일의 해당 파일 이름 옆에 있는 값과 일치할 때만 계속하세요.
+
+- **Mac(Apple Silicon).** DMG와 `SHA256SUMS-macOS.txt`를 다운로드하세요. 터미널에서 `shasum -a 256 "downloaded-file.dmg"`를 실행하세요. 체크섬이 일치하면 DMG를 열고 EzySlides를 **응용 프로그램** 폴더로 끌어다 놓은 뒤 그 폴더에서 실행하세요. macOS에서 첫 실행을 차단하면 **시스템 설정 → 개인정보 보호 및 보안**에서 **확인 없이 열기**(Open Anyway)가 표시되는 경우 선택하고 확인하세요.
+- **Windows.** PC에 맞는 ZIP(x64 또는 ARM64)과 `SHA256SUMS-Windows.txt`를 다운로드하세요. PowerShell에서 `Get-FileHash -Algorithm SHA256 -LiteralPath '.\downloaded-file.zip'`를 실행하세요. 체크섬이 일치하면 ZIP 전체의 압축을 풀고 해당 폴더에서 `EzySlides.exe`를 실행하세요. SmartScreen에 **Windows의 PC 보호** 화면이 표시되면 계속할 수 있는 경우 **추가 정보 → 실행**(More info → Run anyway)을 선택하세요.
+
 지원: **ezyslides.19dy2@aleeas.com** · [타사 고지](THIRD_PARTY_NOTICES.txt)
 
 </details>
@@ -213,6 +241,13 @@ EzySlides использует ваши существующие файлы на
 [Последний выпуск](https://github.com/shrill3713/EzySlides-downloads/releases/latest) · [Все выпуски](https://github.com/shrill3713/EzySlides-downloads/releases)
 
 Поддерживаемые системы, инструкции по установке и сведения о сборке указаны в каждом выпуске. Этот обзор описывает текущее приложение с временными сеансами; предыдущие версии для Mac и Windows могут работать иначе.
+
+### Установка EzySlides
+
+Скачайте пакет и файл контрольных сумм из одного и того же выпуска на GitHub. Замените имя файла в примере на имя скачанного файла и выполните команду в папке загрузок. Продолжайте, только если значение SHA-256 совпадает со значением для этого файла в списке контрольных сумм.
+
+- **Mac с чипом Apple.** Скачайте DMG и `SHA256SUMS-macOS.txt`. В Терминале выполните `shasum -a 256 "downloaded-file.dmg"`. Если контрольная сумма совпала, откройте DMG, перетащите EzySlides в папку **Программы** и запустите приложение из этой папки. Если macOS блокирует первый запуск, откройте **Системные настройки → Конфиденциальность и безопасность**, нажмите **Всё равно открыть** (Open Anyway), если эта кнопка доступна, и подтвердите действие.
+- **Windows.** Скачайте ZIP для вашего компьютера (x64 или ARM64) и `SHA256SUMS-Windows.txt`. В PowerShell выполните `Get-FileHash -Algorithm SHA256 -LiteralPath '.\downloaded-file.zip'`. Если контрольная сумма совпала, распакуйте весь ZIP и запустите `EzySlides.exe` из распакованной папки. Если SmartScreen показывает сообщение **Система Windows защитила ваш компьютер**, выберите **Подробнее → Выполнить в любом случае** (More info → Run anyway), если этот вариант доступен.
 
 Поддержка: **ezyslides.19dy2@aleeas.com** · [Уведомления о сторонних компонентах](THIRD_PARTY_NOTICES.txt)
 
