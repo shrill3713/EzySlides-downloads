@@ -45,9 +45,21 @@ Download the package and its checksum file from the same GitHub release. In the 
 - **Mac (Apple Silicon).** Download the DMG and `SHA256SUMS-macOS.txt`. In Terminal, run `shasum -a 256 "downloaded-file.dmg"`. Once the checksum matches, open the DMG, drag EzySlides to **Applications**, and open the app from there. If macOS blocks the first launch, open **System Settings → Privacy & Security**, choose **Open Anyway** if offered, and confirm.
 - **Windows.** Download the ZIP for your PC (x64 or ARM64) and `SHA256SUMS-Windows.txt`. In PowerShell, run `Get-FileHash -Algorithm SHA256 -LiteralPath '.\downloaded-file.zip'`. Once the checksum matches, extract the entire ZIP and open `EzySlides.exe` from the extracted folder. If SmartScreen shows **Windows protected your PC**, choose **More info → Run anyway** if offered.
 
-### Help with Zoom audio on Windows
+### Windows help
+
+#### Zoom audio over HDMI
 
 If you use an HDMI TV as the audience display, open **Zoom → Settings → Audio → Speaker** and select the PC’s built-in speakers or a separate wired or Bluetooth speaker instead of the TV speakers. Then share the EzySlides audience window with **Share Sound** enabled. On Windows, selecting the HDMI TV as Zoom’s speaker can make local volume changes affect what attendees hear.
+
+#### Keep the audience display steady with taskbar previews
+
+If hovering over a taskbar preview temporarily hides the audience window:
+
+1. Press **Win + R**, enter `SystemPropertiesPerformance.exe`, and press **Enter**.
+2. On the **Visual Effects** tab, clear **Enable Peek**.
+3. Click **Apply**, then **OK**.
+
+The thumbnails still appear when you hover. The audience display stays in place until you click a preview.
 
 Support: **ezyslides.19dy2@aleeas.com** · [Third-party notices](THIRD_PARTY_NOTICES.txt)
 
@@ -100,9 +112,21 @@ EzySlides 直接使用您现有的文件，不会在应用内复制或存储幻�
 - **Mac（Apple 芯片）。** 下载 DMG 和 `SHA256SUMS-macOS.txt`。在终端中运行 `shasum -a 256 "downloaded-file.dmg"`。校验通过后，打开 DMG，将 EzySlides 拖到**应用程序**文件夹，再从该文件夹打开应用。如果 macOS 阻止首次启动，请打开**系统设置 → 隐私与安全性**。如果显示**仍要打开**（Open Anyway），请点击并确认。
 - **Windows。** 下载适合电脑的 ZIP（x64 或 ARM64）和 `SHA256SUMS-Windows.txt`。在 PowerShell 中运行 `Get-FileHash -Algorithm SHA256 -LiteralPath '.\downloaded-file.zip'`。校验通过后，解压整个 ZIP，再从解压后的文件夹运行 `EzySlides.exe`。如果 SmartScreen 显示 **Windows 已保护你的电脑**，且提供继续选项，请选择**更多信息 → 仍要运行**（More info → Run anyway）。
 
-### Windows 上的 Zoom 音频帮助
+### Windows 使用帮助
+
+#### 通过 HDMI 连接电视时的 Zoom 音频
 
 如果通过 HDMI 连接电视向观众显示画面，请打开 **Zoom → 设置 → 音频 → 扬声器**，选择电脑的内置扬声器或其他有线或蓝牙扬声器，避免使用电视扬声器。然后共享 EzySlides 观众窗口，并启用**共享声音**（Share Sound）。在 Windows 上，如果将 HDMI 电视选为 Zoom 的扬声器，调节本机音量可能会改变与会者听到的声音大小。
+
+#### 预览任务栏窗口时保持观众画面不变
+
+如果将鼠标悬停在任务栏缩略图上会暂时隐藏观众窗口，请按以下步骤操作：
+
+1. 按 **Win + R**，输入 `SystemPropertiesPerformance.exe`，然后按 **Enter**。
+2. 在**视觉效果**（Visual Effects）选项卡中，取消勾选**启用速览**（Enable Peek）。
+3. 点击**应用**，再点击**确定**。
+
+将鼠标悬停在任务栏图标上时仍会显示缩略图；点击预览之前，观众画面会保持不变。
 
 支持：**ezyslides.19dy2@aleeas.com** · [第三方声明](THIRD_PARTY_NOTICES.txt)
 
@@ -155,9 +179,21 @@ EzySlides は既存のファイルを直接使用します。スライドやメ�
 - **Mac（Apple シリコン）。** DMG と `SHA256SUMS-macOS.txt` をダウンロードします。ターミナルで `shasum -a 256 "downloaded-file.dmg"` を実行します。一致したら DMG を開き、EzySlides を**アプリケーション**フォルダにドラッグして、そこから開きます。初回起動がブロックされた場合は、**システム設定 → プライバシーとセキュリティ**で**このまま開く**（Open Anyway）が表示されたら選択し、確認します。
 - **Windows。** PC に合った ZIP（x64 または ARM64）と `SHA256SUMS-Windows.txt` をダウンロードします。PowerShell で `Get-FileHash -Algorithm SHA256 -LiteralPath '.\downloaded-file.zip'` を実行します。一致したら ZIP 全体を展開し、展開先から `EzySlides.exe` を開きます。SmartScreen に **Windows によって PC が保護されました**と表示されたら、選択肢がある場合は**詳細情報 → 実行**（More info → Run anyway）を選びます。
 
-### Windows での Zoom 音声に関するヘルプ
+### Windows のヘルプ
+
+#### HDMI 接続時の Zoom 音声
 
 HDMI で接続したテレビを観客用ディスプレイとして使う場合は、**Zoom → 設定 → オーディオ → スピーカー**で、テレビのスピーカーの代わりに PC 内蔵のスピーカーか、別の有線または Bluetooth スピーカーを選びます。その後、**サウンドを共有**（Share Sound）を有効にして、EzySlides の観客用ウィンドウを共有してください。Windows では、HDMI 接続のテレビを Zoom のスピーカーとして選ぶと、PC 側で音量を変えた際に参加者に届く音量も変わることがあります。
+
+#### タスクバーのプレビューで観客用ウィンドウが隠れる場合
+
+タスクバーのプレビューにマウスを合わせると観客用ウィンドウが一時的に隠れる場合は、次の手順を行ってください。
+
+1. **Win + R** キーを押し、`SystemPropertiesPerformance.exe` と入力して **Enter** キーを押します。
+2. **視覚効果**（Visual Effects）タブで、**プレビューを有効にする**（Enable Peek）のチェックを外します。
+3. **適用**、**OK** の順にクリックします。
+
+マウスを合わせると引き続きサムネイルが表示されます。プレビューをクリックするまで、観客用ウィンドウの表示は変わりません。
 
 サポート：**ezyslides.19dy2@aleeas.com** · [サードパーティのライセンス情報](THIRD_PARTY_NOTICES.txt)
 
@@ -210,9 +246,21 @@ EzySlides는 기존 파일을 직접 사용합니다. 슬라이드나 미디어�
 - **Mac(Apple Silicon).** DMG와 `SHA256SUMS-macOS.txt`를 다운로드하세요. 터미널에서 `shasum -a 256 "downloaded-file.dmg"`를 실행하세요. 체크섬이 일치하면 DMG를 열고 EzySlides를 **응용 프로그램** 폴더로 끌어다 놓은 뒤 그 폴더에서 실행하세요. macOS에서 첫 실행을 차단하면 **시스템 설정 → 개인정보 보호 및 보안**에서 **확인 없이 열기**(Open Anyway)가 표시되는 경우 선택하고 확인하세요.
 - **Windows.** PC에 맞는 ZIP(x64 또는 ARM64)과 `SHA256SUMS-Windows.txt`를 다운로드하세요. PowerShell에서 `Get-FileHash -Algorithm SHA256 -LiteralPath '.\downloaded-file.zip'`를 실행하세요. 체크섬이 일치하면 ZIP 전체의 압축을 풀고 해당 폴더에서 `EzySlides.exe`를 실행하세요. SmartScreen에 **Windows의 PC 보호** 화면이 표시되면 계속할 수 있는 경우 **추가 정보 → 실행**(More info → Run anyway)을 선택하세요.
 
-### Windows에서 Zoom 오디오 설정하기
+### Windows 도움말
+
+#### HDMI 연결 시 Zoom 오디오
 
 HDMI로 연결한 TV를 관객용 디스플레이로 사용하는 경우, **Zoom → 설정 → 오디오 → 스피커**에서 TV 스피커 대신 PC 내장 스피커나 별도의 유선 또는 Bluetooth 스피커를 선택하세요. 그런 다음 **소리 공유**(Share Sound)를 켠 상태에서 EzySlides 관객용 창을 공유하세요. Windows에서는 HDMI TV를 Zoom 스피커로 선택하면 PC의 볼륨을 조절할 때 참가자가 듣는 소리 크기도 달라질 수 있습니다.
+
+#### 작업 표시줄 미리 보기에서 관객용 화면 유지하기
+
+작업 표시줄 미리 보기에 마우스 포인터를 올렸을 때 관객용 창이 잠시 가려지면 다음과 같이 설정하세요.
+
+1. **Win + R**을 누르고 `SystemPropertiesPerformance.exe`를 입력한 뒤 **Enter**를 누르세요.
+2. **시각 효과**(Visual Effects) 탭에서 **미리 보기 사용**(Enable Peek)의 체크를 해제하세요.
+3. **적용**, **확인** 순서로 클릭하세요.
+
+마우스 포인터를 올리면 미리 보기 썸네일은 계속 표시됩니다. 미리 보기를 클릭할 때까지 관객용 화면은 그대로 유지됩니다.
 
 지원: **ezyslides.19dy2@aleeas.com** · [타사 고지](THIRD_PARTY_NOTICES.txt)
 
@@ -265,9 +313,21 @@ EzySlides использует ваши существующие файлы на
 - **Mac с чипом Apple.** Скачайте DMG и `SHA256SUMS-macOS.txt`. В Терминале выполните `shasum -a 256 "downloaded-file.dmg"`. Если контрольная сумма совпала, откройте DMG, перетащите EzySlides в папку **Программы** и запустите приложение из этой папки. Если macOS блокирует первый запуск, откройте **Системные настройки → Конфиденциальность и безопасность**, нажмите **Всё равно открыть** (Open Anyway), если эта кнопка доступна, и подтвердите действие.
 - **Windows.** Скачайте ZIP для вашего компьютера (x64 или ARM64) и `SHA256SUMS-Windows.txt`. В PowerShell выполните `Get-FileHash -Algorithm SHA256 -LiteralPath '.\downloaded-file.zip'`. Если контрольная сумма совпала, распакуйте весь ZIP и запустите `EzySlides.exe` из распакованной папки. Если SmartScreen показывает сообщение **Система Windows защитила ваш компьютер**, выберите **Подробнее → Выполнить в любом случае** (More info → Run anyway), если этот вариант доступен.
 
-### Настройка звука Zoom в Windows
+### Помощь для Windows
+
+#### Звук Zoom при подключении телевизора по HDMI
 
 Если вы используете телевизор, подключённый по HDMI, как экран для зрителей, откройте **Zoom → Настройки → Звук → Динамик**. Вместо динамиков телевизора выберите встроенные динамики компьютера либо отдельную проводную или Bluetooth-колонку. Затем включите **Совместное использование звука** (Share Sound) и начните демонстрацию окна EzySlides для зрителей. В Windows при выборе телевизора в качестве динамика Zoom изменение громкости на компьютере может повлиять и на громкость звука у участников встречи.
+
+#### Как сохранить окно для зрителей при просмотре миниатюр на панели задач
+
+Если при наведении указателя на миниатюру на панели задач окно для зрителей скрывается на время, выполните следующие действия.
+
+1. Нажмите **Win + R**, введите `SystemPropertiesPerformance.exe` и нажмите **Enter**.
+2. На вкладке **Визуальные эффекты** (Visual Effects) снимите флажок **Включить Peek** (Enable Peek).
+3. Нажмите **Применить**, затем **ОК**.
+
+При наведении указателя миниатюры по-прежнему отображаются. Окно для зрителей остаётся на месте, пока вы не нажмёте на миниатюру.
 
 Поддержка: **ezyslides.19dy2@aleeas.com** · [Уведомления о сторонних компонентах](THIRD_PARTY_NOTICES.txt)
 
